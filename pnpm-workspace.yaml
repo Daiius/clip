@@ -53,7 +53,8 @@ catalog:
 # 最新を即追従したい依存（Drizzle RC 等）は catalog で exact pin して例外化する。
 minimumReleaseAge: 4320
 
-# postinstall ビルドを許可する依存（明示したものだけ走らせる）
-onlyBuiltDependencies:
-  - "@tailwindcss/oxide"
-  - esbuild
+# postinstall ビルドを許可する依存（明示したものだけ走らせる）。
+# ここに無い依存がビルドを持つと、pnpm 11 以降は install が失敗する（strictDepBuilds の既定が true）。
+allowBuilds:
+  "@tailwindcss/oxide": true
+  esbuild: true
