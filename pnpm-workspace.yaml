@@ -32,7 +32,7 @@ catalog:
   "@types/react": ^19.2.0
   "@types/react-dom": ^19.2.0
   "@tanstack/react-router": ^1.168.24
-  vite: ^8.1.6
+  vite: ^8.1.7
   "@vitejs/plugin-react": ^5.0.0
   # メモ化はコンパイラに任せる（手書きの useMemo/useCallback を置かない。prd/01 §1）。
   babel-plugin-react-compiler: ^1.0.0
