@@ -24,7 +24,7 @@ catalog:
   # ※ Drizzle は最新 RC を積極採用する方針。exact pin で minimumReleaseAge を実質回避する。
   drizzle-orm: 1.0.0-rc.3
   drizzle-kit: 1.0.0-rc.3
-  mysql2: ^3.22.3
+  mysql2: ^3.25.0
 
   # --- Front (web) ---
   react: ^19.2.5
